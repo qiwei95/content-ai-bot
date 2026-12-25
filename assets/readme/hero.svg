@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">content-ai-bot</title>
+  <desc id="desc">A draft page with red editing marks for the title, voice and image, and an approval box that is still empty</desc>
+  <defs><clipPath id="frame"><rect width="1200" height="360" rx="28"/></clipPath></defs>
+  <g clip-path="url(#frame)" font-family="Georgia,'Times New Roman','Songti SC',serif">
+    <rect x="0" y="0" width="1200" height="360" rx="0" fill="#d9d5ca"/>
+    <text x="56" y="130" font-size="66" font-weight="700" fill="#1d1d1b">content-ai-bot</text>
+    <text x="58" y="186" font-size="26" font-weight="400" fill="#44423c">Sources in, a draft in your voice,</text>
+    <text x="58" y="222" font-size="26" font-weight="400" fill="#44423c">nothing out until you approve it</text>
+    <text x="58" y="286" font-size="24" font-weight="700" fill="#a52716">Planned. Code not published yet.</text>
+    <rect x="640" y="36" width="512" height="324" rx="0" fill="#fbfaf6"/>
+    <text x="676" y="92" font-size="30" font-weight="700" fill="#1d1d1b">Working title</text>
+    <path d="M672 84h214" stroke="#c0311e" stroke-width="4"/>
+    <text x="904" y="91" font-size="26" font-weight="400" fill="#c0311e" font-style="italic">Better title</text>
+    <path d="M676 128h300M676 154h270M676 180h310M676 262h290M676 288h220" stroke="#b9b5a9" stroke-width="8" stroke-linecap="round"/>
+    <rect x="676" y="200" width="140" height="42" rx="0" fill="#e8e5dc"/>
+    <text x="746" y="228" font-size="20" font-weight="400" fill="#6b675c" text-anchor="middle">image</text>
+    <path d="M1000 120c14 4 14 20 14 34s0 30 14 34" fill="none" stroke="#c0311e" stroke-width="4" transform="translate(4 0)"/>
+    <text x="1040" y="162" font-size="24" font-weight="400" fill="#c0311e" font-style="italic">my voice</text>
+    <path d="M830 221h48" stroke="#c0311e" stroke-width="4"/>
+    <text x="888" y="229" font-size="24" font-weight="400" fill="#c0311e" font-style="italic">check this one</text>
+    <rect x="948" y="300" width="30" height="30" fill="none" stroke="#1d1d1b" stroke-width="4"/>
+    <text x="992" y="324" font-size="26" font-weight="700" fill="#1d1d1b">Approved</text>
+  </g>
+</svg>
